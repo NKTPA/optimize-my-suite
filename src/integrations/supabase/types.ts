@@ -27,6 +27,7 @@ export type Database = {
           user_id: string
           workspace_id: string | null
         }
+        ComputedFields: never
         Insert: {
           analysis_result?: Json | null
           created_at?: string
@@ -74,6 +75,7 @@ export type Database = {
           created_at: string
           key_hash: string
         }
+        ComputedFields: never
         Insert: {
           api_key_id: string
           created_at?: string
@@ -111,6 +113,7 @@ export type Database = {
           revoked_at: string | null
           workspace_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -155,6 +158,7 @@ export type Database = {
           overall_score: number | null
           url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -181,6 +185,7 @@ export type Database = {
           id: string
           ip_hash: string
         }
+        ComputedFields: never
         Insert: {
           allowed?: boolean
           created_at?: string
@@ -199,29 +204,30 @@ export type Database = {
       }
       audit_signal_log: {
         Row: {
-          computed_scores: Json
+          computed_scores: NonNullable<Json>
           created_at: string
           id: string
           llm_evidence: Json | null
-          raw_signals: Json
+          raw_signals: NonNullable<Json>
           url: string
           website_type: Json | null
         }
+        ComputedFields: never
         Insert: {
-          computed_scores: Json
+          computed_scores: NonNullable<Json>
           created_at?: string
           id?: string
           llm_evidence?: Json | null
-          raw_signals: Json
+          raw_signals: NonNullable<Json>
           url: string
           website_type?: Json | null
         }
         Update: {
-          computed_scores?: Json
+          computed_scores?: NonNullable<Json>
           created_at?: string
           id?: string
           llm_evidence?: Json | null
-          raw_signals?: Json
+          raw_signals?: NonNullable<Json>
           url?: string
           website_type?: Json | null
         }
@@ -235,6 +241,7 @@ export type Database = {
           name: string
           workspace_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           created_at?: string
@@ -273,6 +280,7 @@ export type Database = {
           id: string
           tag_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           history_id: string
@@ -313,6 +321,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           agency_name?: string | null
           agency_website?: string | null
@@ -347,6 +356,7 @@ export type Database = {
           updated_at: string
           workspace_id: string
         }
+        ComputedFields: never
         Insert: {
           accent_color?: string | null
           agency_name?: string | null
@@ -397,6 +407,7 @@ export type Database = {
           user_id: string
           workspace_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -444,6 +455,7 @@ export type Database = {
           updated_at: string
           workspace_id: string
         }
+        ComputedFields: never
         Insert: {
           analyses_used?: number
           id?: string
@@ -495,6 +507,7 @@ export type Database = {
           trial_ends_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           current_period_end?: string | null
@@ -539,6 +552,7 @@ export type Database = {
           revoked_at: string | null
           workspace_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string | null
@@ -587,6 +601,7 @@ export type Database = {
           trial_ends_at: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           current_period_end?: string | null
@@ -615,7 +630,10 @@ export type Database = {
       }
     }
     Functions: {
-      check_api_keys_safe_security: { Args: never; Returns: boolean }
+      check_api_keys_safe_security: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
       get_user_workspace_id: { Args: { _user_id: string }; Returns: string }
       increment_workspace_analyses: {
         Args: { _limit: number; _workspace_id: string }
