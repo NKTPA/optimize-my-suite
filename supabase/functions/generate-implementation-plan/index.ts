@@ -399,7 +399,7 @@ Based on the analysis findings, create a concrete, ready-to-implement plan with 
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "google/gemini-2.5-flash",
+        model: "google/gemini-3.8-flash",
         messages: [
           { role: "system", content: IMPLEMENTATION_PROMPT },
           { role: "user", content: userContent },
