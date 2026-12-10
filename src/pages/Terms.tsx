@@ -126,8 +126,8 @@ export default function Terms() {
             <p>
               These Terms are governed by the laws of the State of Florida, USA, without regard to conflict
               of laws principles. For any questions about these Terms, please contact us at{" "}
-              <a href="mailto:support@optimizemysuite.com" className="text-primary hover:underline">
-                support@optimizemysuite.com
+              <a href="mailto:hello@vibingsolutions.ai" className="text-primary hover:underline">
+                hello@vibingsolutions.ai
               </a>
               .
             </p>

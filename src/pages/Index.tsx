@@ -52,7 +52,7 @@ const faqs = [
   { q: "What does the white-label PDF look like?", a: "A polished, branded report with your logo, your colors, and your agency name. Clients see your brand, not ours. It includes scores, specific findings, and prioritized recommendations." },
   { q: "Can I try it before committing?", a: "Yes. Every plan starts with a 3-day free trial. Run audits, generate PDFs, test batch mode — no credit card required." },
   { q: "How does the scoring work?", a: "Every score is based on transparent, repeatable criteria — not AI opinions. We check for specific elements (like whether a CTA exists above the fold, whether trust signals are present, whether mobile tap targets are sized correctly) and score based on what we find. If we can't access something, it's marked NOT SCORABLE rather than penalized." },
-  { q: "Can my team use this too?", a: "Each subscription includes one login per workspace. Need several users? Email us at support@optimizemysuite.com and we'll set it up." },
+  { q: "Can my team use this too?", a: "Each subscription includes one login per workspace. Need several users? Email us at hello@vibingsolutions.ai and we'll set it up." },
   { q: "What if I need more analyses than my plan allows?", a: "You can upgrade anytime. Overages are handled gracefully — we'll let you know when you're approaching your limit so there are no surprises." },
 ];
 

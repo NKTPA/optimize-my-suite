@@ -111,7 +111,7 @@ export function MarketingFooter() {
           <p className="mb-4 text-sm font-medium text-foreground">Support</p>
           <ul className="space-y-2">
             <li><Link to="/auth" className={linkCls}>Log in</Link></li>
-            <li><a href="mailto:support@optimizemysuite.com" className={linkCls}>Contact support</a></li>
+            <li><a href="mailto:hello@vibingsolutions.ai" className={linkCls}>Contact support</a></li>
             <li><a href="/#faq" className={linkCls}>FAQ</a></li>
           </ul>
         </div>

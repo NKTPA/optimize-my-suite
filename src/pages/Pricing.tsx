@@ -296,7 +296,7 @@ export default function Pricing() {
               Talk to us about high-volume or white-label reseller needs.
             </p>
             <Button asChild size="lg" className="mt-8 bg-background text-foreground hover:bg-background/90">
-              <a href="mailto:support@optimizemysuite.com?subject=Demo%20request%20%E2%80%94%20OptimizeMySuite">
+              <a href="mailto:hello@vibingsolutions.ai?subject=Demo%20request%20%E2%80%94%20OptimizeMySuite">
                 Book a demo <ArrowRight className="h-4 w-4" />
               </a>
             </Button>

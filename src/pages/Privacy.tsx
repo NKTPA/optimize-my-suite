@@ -92,8 +92,8 @@ export default function Privacy() {
               Depending on your location, you may have rights under laws such as the GDPR or CCPA, including the
               right to access, correct, delete, or export your personal data, and the right to object to or restrict
               certain processing. To exercise these rights, contact us at{" "}
-              <a href="mailto:support@optimizemysuite.com" className="text-primary hover:underline">
-                support@optimizemysuite.com
+              <a href="mailto:hello@vibingsolutions.ai" className="text-primary hover:underline">
+                hello@vibingsolutions.ai
               </a>
               . We will respond to verifiable requests in accordance with applicable law.
             </p>
@@ -115,8 +115,8 @@ export default function Privacy() {
             <h2 className="text-xl font-semibold text-foreground mt-8 mb-3">7. Contact us</h2>
             <p>
               If you have questions about this Privacy Policy or our data practices, please contact us at{" "}
-              <a href="mailto:support@optimizemysuite.com" className="text-primary hover:underline">
-                support@optimizemysuite.com
+              <a href="mailto:hello@vibingsolutions.ai" className="text-primary hover:underline">
+                hello@vibingsolutions.ai
               </a>
               .
             </p>
