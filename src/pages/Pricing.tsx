@@ -44,7 +44,6 @@ const plans = [
       "Custom branding on PDFs",
       "Client tagging & organization",
       "Priority email support",
-      "Team seats — coming soon",
     ],
     cta: "Start Free Trial",
     popular: true,
@@ -62,9 +61,7 @@ const plans = [
       "Unlimited history",
       "Custom branding on PDFs",
       "Client tagging & organization",
-      "API access — coming soon",
       "Priority email support",
-      "Team seats — coming soon",
     ],
     cta: "Start Free Trial",
     popular: false,
@@ -80,8 +77,6 @@ const comparisonFeatures = [
   { feature: "Blueprint generator", starter: true, pro: true, scale: true },
   { feature: "Custom PDF branding", starter: false, pro: true, scale: true },
   { feature: "Client tagging", starter: false, pro: true, scale: true },
-  { feature: "Team seats", starter: "Coming soon", pro: "Coming soon", scale: "Coming soon" },
-  { feature: "API access", starter: false, pro: false, scale: "Coming soon" },
   { feature: "Support", starter: "Email", pro: "Priority email", scale: "Priority email" },
 ];
 

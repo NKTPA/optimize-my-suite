@@ -52,7 +52,7 @@ const faqs = [
   { q: "What does the white-label PDF look like?", a: "A polished, branded report with your logo, your colors, and your agency name. Clients see your brand, not ours. It includes scores, specific findings, and prioritized recommendations." },
   { q: "Can I try it before committing?", a: "Yes. Every plan starts with a 3-day free trial. Run audits, generate PDFs, test batch mode — no credit card required." },
   { q: "How does the scoring work?", a: "Every score is based on transparent, repeatable criteria — not AI opinions. We check for specific elements (like whether a CTA exists above the fold, whether trust signals are present, whether mobile tap targets are sized correctly) and score based on what we find. If we can't access something, it's marked NOT SCORABLE rather than penalized." },
-  { q: "Can my team use this too?", a: "Team seats are coming soon on Pro and Scale. Today each subscription is single-user — one login per workspace. We'll email existing subscribers when invites go live." },
+  { q: "Can my team use this too?", a: "Each subscription includes one login per workspace. Need several users? Email us at support@optimizemysuite.com and we'll set it up." },
   { q: "What if I need more analyses than my plan allows?", a: "You can upgrade anytime. Overages are handled gracefully — we'll let you know when you're approaching your limit so there are no surprises." },
 ];
 
@@ -65,7 +65,7 @@ const featureCards = [
   { icon: Search, title: "SEO & Local Visibility", description: "Assess Google findability with scoring agencies can defend in client meetings." },
   { icon: Shield, title: "Trust & Credibility Signals", description: "Check if reviews, certifications, and guarantees are properly showcased." },
   { icon: Wrench, title: "Technical Foundations", description: "SSL, structured data, and essential technical elements that affect rankings." },
-  { icon: Sparkles, title: "Actionable Implementation Pack", description: "Done-for-you copy, layout suggestions, and rebuild prompts your team can execute." },
+  { icon: Sparkles, title: "Actionable Implementation Pack", description: "Done-for-you copy and layout recommendations your team can execute." },
 ];
 
 const trustPoints = [
@@ -78,8 +78,8 @@ const trustPoints = [
 
 const plans = [
   { name: "Starter", price: 49, analyses: "25", features: ["25 analyses/month", "White-label PDFs", "10-URL batch mode"], forWho: "Solo consultants testing the waters" },
-  { name: "Pro", price: 149, analyses: "150", features: ["150 analyses/month", "Custom branding", "50-URL batch mode", "Client tagging & organization", "Team seats — coming soon"], popular: true, forWho: "Growing agencies scaling client work" },
-  { name: "Scale", price: 399, analyses: "500", features: ["500 analyses/month", "Unlimited batch mode", "API access — coming soon", "Priority email support", "Team seats — coming soon"], forWho: "High-volume agencies and white-label resellers" },
+  { name: "Pro", price: 149, analyses: "150", features: ["150 analyses/month", "Custom branding", "50-URL batch mode", "Client tagging & organization"], popular: true, forWho: "Growing agencies scaling client work" },
+  { name: "Scale", price: 399, analyses: "500", features: ["500 analyses/month", "Unlimited batch mode", "Priority email support"], forWho: "High-volume agencies and white-label resellers" },
 ];
 
 
